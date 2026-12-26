@@ -1,4 +1,4 @@
-module github.com/ThingsPanel/thingspanel-connector-kit/connectors/obd2
+module github.com/ThingsPanel/thingspanel-plugin-obd2
 
 go 1.22
 
